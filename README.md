@@ -27,3 +27,7 @@ python LOGP2.PY
 
 The script prints the raw model prediction and either `Loan Approved` or `Loan Rejected`.
 
+
+
+## GUI
+Run the Streamlit interface with `streamlit run app.py`. The original `LOGP2.PY` console implementation is preserved.
